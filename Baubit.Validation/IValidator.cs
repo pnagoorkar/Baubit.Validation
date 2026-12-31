@@ -1,4 +1,4 @@
-﻿using FluentResults;
+﻿using Baubit.Traceability;
 
 namespace Baubit.Validation
 {
